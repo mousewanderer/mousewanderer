@@ -62,5 +62,4 @@
 </details>
 
 
-Status: DONE - (summer internship - dost- php - sql, laravel, xammp, stress and Claude leverage)
-THESIS NOOOOOOOO
+Status: ALL DONE
